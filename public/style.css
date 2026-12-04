@@ -1,0 +1,161 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.container {
+    background-color: #fff;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cabecalho h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.cabecalho p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.consulta label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.campo-consulta {
+    display: flex;
+    gap: 10px;
+}
+
+.campo-consulta input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
+
+.campo-consulta input:focus {
+    border-color: #222;
+}
+
+.campo-consulta button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #222;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.campo-consulta button:hover {
+    background-color: #444;
+}
+
+.campo-consulta button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+#mensagem {
+    font-size: 14px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.resultado {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.resultado[hidden] {
+    display: none;
+}
+
+.resultado h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.campo-resultado {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.campo-resultado:last-child {
+    border-bottom: none;
+}
+
+.campo-resultado span {
+    font-size: 12px;
+    color: #777;
+}
+
+.campo-resultado strong {
+    font-size: 15px;
+    font-weight: normal;
+    color: #222;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+    color: #888;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    .cabecalho h1 {
+        font-size: 24px;
+    }
+
+    .campo-consulta {
+        flex-direction: column;
+    }
+
+    .campo-consulta button {
+        width: 100%;
+    }
+}

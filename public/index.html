@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta CEP</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="cabecalho">
+            <h1>Consulta de CEP</h1>
+        </header>
+
+        <section class="consulta">
+
+            <form id="form-consulta" novalidate>
+
+                <label for="cep">Informe o CEP</label>
+
+                <div class="campo-consulta">
+                    <input
+                        type="text"
+                        id="cep"
+                        placeholder="00000-000"
+                        autocomplete="postal-code"
+                        required
+                    >
+
+                    <button type="submit" id="btn-consultar">
+                        Consultar
+                    </button>
+                </div>
+
+            </form>
+
+            <p id="mensagem" role="status" aria-live="polite"></p>
+
+        </section>
+
+        <section id="resultado" class="resultado" hidden>
+
+            <h2>Endereço encontrado</h2>
+
+            <div class="campo-resultado">
+                <span>CEP</span>
+                <strong id="resultado-cep"></strong>
+            </div>
+
+            <div class="campo-resultado">
+                <span>Logradouro</span>
+                <strong id="resultado-logradouro"></strong>
+            </div>
+
+            <div class="campo-resultado">
+                <span>Bairro</span>
+                <strong id="resultado-bairro"></strong>
+            </div>
+
+            <div class="campo-resultado">
+                <span>Cidade</span>
+                <strong id="resultado-cidade"></strong>
+            </div>
+
+            <div class="campo-resultado">
+                <span>Estado</span>
+                <strong id="resultado-estado"></strong>
+            </div>
+
+        </section>
+
+    
+
+    </main>
+
+</body>
+
+</html>
